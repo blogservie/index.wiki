@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/g8j6Alhl.jpg)
 
-They say that the best tax debt advice doesn’t come cheap, so it’s important than when you do go seeking some, you arm yourself with sound knowledge. If you don’t you are likely to face frustration and lots of wasted effort. This article will help you avoid these things by outlining three of the most important considerations necessary when trying to get tax problem help with your taxes. And just for the record, all this advice here is 100% free.
+They say that the best tax debt advice doesn’t come cheap, so it’s important than when you do go seeking some, you arm yourself with sound knowledge. If you don’t you are likely to face frustration and lots of wasted effort. This article will help you avoid these things by outlining three of the most important considerations necessary when trying to get [tax problem help](https://defensetax.com/irs-tax-problem/) with your taxes. And just for the record, all this advice here is 100% free.
 
 ### So without any further delays, here are the three killer tips:
 
